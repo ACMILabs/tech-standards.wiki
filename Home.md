@@ -67,7 +67,7 @@ Suppliers can assume:
 
 The exact requirements that are needed for each installation typically depend on user interface, technical complexity and networking needs. The following sections should be read after assessing the installation in question, as not all measures will be needed for some installations. 
 
-All technology suppliers should read the sections on [[Delivery, Documentation and Support]], [[Hardware]], [[Software and content]], [[Naming Conventions]] and [[Backups]].
+All technology suppliers should read the sections on [[Delivery, Documentation and Support]], [[Hardware]], [[Software and content]], [[Naming Conventions]] and [[Backups and Disaster Recovery]].
 
 The following questions will help to determine which other parts of this document to read in depth. If your answer is *"No"* to these questions, then ignore the related sections.
 
