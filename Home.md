@@ -67,10 +67,10 @@ Suppliers can assume:
 
 The exact requirements that are needed for each installation typically depend on user interface, technical complexity and networking needs. The following sections should be read after assessing the installation in question, as not all measures will be needed for some installations. 
 
-All technology suppliers should read the sections on [[Delivery, Documentation and Support]], Hardware, **Software and content**, **Naming Conventions** and **Backups**.
+All technology suppliers should read the sections on [[Delivery, Documentation and Support]], [[Hardware]], [[Software and content]], [[Naming Conventions]] and [[Backups]].
 
 The following questions will help to determine which other parts of this document to read in depth. If your answer is *"No"* to these questions, then ignore the related sections.
 
-- Will computer/s or device/s need to be housed near the work on the gallery floor? If *"Yes"* then read the **Case and cabinet design** section.
-- Does the work require network access including for power and show control? If *"Yes"* then read the **Networking** section.
-- Does the user interface require the user to access keyboard or mouse? If *"Yes"* then read the **User interface such as keyboards, mice, controllers, touch screens, cameras** section.
+- Will computer/s or device/s need to be housed near the work on the gallery floor? If *"Yes"* then read the [[Case and cabinet design]] section.
+- Does the work require network access including for power and show control? If *"Yes"* then read the [[Networking]] section.
+- Does the user interface require the user to access keyboard or mouse? If *"Yes"* then read the [[User interface such as keyboards, mice, controllers, touch screens, cameras]] section.
