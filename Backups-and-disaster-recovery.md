@@ -1,4 +1,4 @@
-|FIELD1|Solution specification                                                                                                               |Priority|Complies Y/N/na/partial/tbc|Supplier Comments|
+||Solution specification                                                                                                               |Priority|Complies Y/N/na/partial/tbc|Supplier Comments|
 |------|-------------------------------------------------------------------------------------------------------------------------------------|--------|---------------------------|-----------------|
 |1     |Delivery shall include a disaster recovery plan that outlines all steps needed to rebuild the system after total hardware failure.   |MUST    |                           |                 |
 |2     |Delivery shall include a code archive and a working final disk image stored on ACMI’s SAN. ACMI's ICT team can assist in preparation of this image.|SHOULD  |                           |                 |
