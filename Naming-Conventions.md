@@ -2,6 +2,13 @@ It MUST be possible to edit network computer names to match ICT device naming st
 
 Given that some complex artworks may require particular names in order for the artwork to operate, please consult ACMI about appropriate names.
 
+# User accounts
+
+User Accounts
+[redacted] – local administrator account used by ICT staff at ACMI.
+[redacted] – local administrator account used by AV and non ICT staff to administer computers.
+[redacted] – local account used by visitors to interact with the computer. 
+
 # Suggested folder Structure
 
 The root directory on each computer contains a folder "content". That folder contains three sub-folders; "production", "clean" and "admin".
