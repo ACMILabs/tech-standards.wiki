@@ -1,0 +1,14 @@
+Most interactives and video games have specific requirements for these devices depending on the nature of the content and the interaction it requires. Relative complexity of the experience tends to increase the number of user interface components in use.
+
+(While we don't commission new work that uses keyboards and mice, we often exhibit games and other software which uses them.)
+
+||Solution specification                                                                                                               |Priority|Complies Y/N/na/partial/tbc|Supplier Comments|
+|------|-------------------------------------------------------------------------------------------------------------------------------------|--------|---------------------------|-----------------|
+|1     |Keyboards are the most problematic of all user devices, because these can allow relatively full access to the operating system and the network. Keyboards MUST not be available to the user. On screen keyboards on touchscreens are acceptable so long as these exclude use of modifier keys such as the Windows, Control or Alt keys. If a normal keyboard is required for the work then it shall be as simple as possible and exclude multimedia buttons and the like.|MUST    |                           |                 |
+|2     |Mice shall be avoided, but if unavoidable shall disable use of the 'right' click function as this is unintuitive, and is also used for a large number of operating system functions.|SHOULD  |                           |                 |
+|3     |Games controllers provide an intuitive experience for gaming and the more modern USB controllers are preferred for USB computers. Legacy non USB controllers shall not be used on devices as these require adapters that introduce risk factors.|SHOULD  |                           |                 |
+|4     |Touch screens are intuitive and preclude the user from accessing most operating system features. Touch screens shall not require double-tap or two-fingered taps.|SHOULD  |                           |                 |
+|5     |Camera and touch screen systems, if used, shall include calibration methods, whether these are standard operating system utilities or built into the content of the work.|MUST    |                           |                 |
+|6     |All devices handled by visitors shall have secure tethering systems.                                                                 |MUST    |                           |                 |
+|7     |Devices that can be dropped by the visitor shall have tethering systems that retract the devices into their default position, or otherwise prevent impact with floor or walls.|SHOULD  |                           |                 |
+|8     |Parts of devices and walls that may suffer impact shall have protective surfaces                                                     |SHOULD  |                           |                 |
