@@ -1,6 +1,6 @@
 # Common Standards for Exhibition Technology
 
-This document set contains a supplier-facing set of guidelines, grouped by applicable technology area. At ACMI we are using these standards as a procurement tool and sign-off checklist, and we thought it would be useful to publish them here so that other public institutions can benefit. We would love to see forks, remixes, extensions and contributions to this work - particularly to incorporate COVID-safe guidelines!
+This document sets out supplier-facing guidelines, that describe how we choose technology, grouped by technology area. At ACMI we are using these standards as a procurement tool and sign-off checklist, and we thought it would be useful to publish them here so that other public institutions can benefit. We would love to see forks, remixes, extensions and contributions to this work - particularly to incorporate COVID-safe guidelines!
 
 ## Usage
 
