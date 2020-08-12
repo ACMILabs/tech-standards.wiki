@@ -1,6 +1,6 @@
 # Common Standards for Exhibition Technology
 
-This document sets out supplier-facing guidelines, that describe how we choose technology, grouped by technology area. At ACMI we are using these standards as a procurement tool and sign-off checklist, and we thought it would be useful to publish them here so that other public institutions can benefit. We would love to see forks, remixes, extensions and contributions to this work - particularly to incorporate COVID-safe guidelines!
+This document sets out a supplier-facing set of guidelines, grouped by technology area. At ACMI we are using these standards as a procurement tool and sign-off checklist, and we thought it would be useful to publish them here so that our colleagues can benefit. We would love to see forks, remixes, extensions and contributions to this work - particularly to incorporate COVID-safe guidelines!
 
 ## Usage
 
@@ -21,13 +21,13 @@ In their proposals, suppliers should indicate:
 
 ## Context and environment
 
-In short, design and deliver technology for groups of raucous schoolchildren. They will be curious, engaged, experimental and will admire the beauty of things. But they will also hit, lean, yank, climb, run into, shake, hide gum, unplug cables, plug in phones, attempt to break, hack, etc.
+In short, design and deliver technology for groups of smart, raucous schoolchildren. They will be curious, engaged, inspired, experimental and will admire the beauty of things. But they will also hit, lean, yank, climb, run into, shake, hide gum, unplug cables, plug in phones, attempt to break, hack, etc.
 
 Consider that many of our visitors have accessibility needs. Our exhibitions are required to be DDA compliant, but we want to exceed that. Choose and design technology that allows access by people with the widest range of needs.
 
 Also consider that our exhibitions generally contain a great deal of technology, all of which generates heat which needs ventilating away in order to protect the technology, and to keep visitors comfortable on hot days.
 
-While we deploy staff to be generally available in galleries, in general we do not want to deploy staff or volunteers to invigilate specific installations or to train visitors to use specific pieces of technology. Therefore, each technology installation needs to instruct visitors in its own proper use.
+While we deploy staff to be generally available in galleries, in general we do not want to deploy staff or volunteers to invigilate specific installations or to train visitors to use specific pieces of technology. Therefore, each technology installation needs to, as much as possible, instruct visitors in its own proper use.
 
 We want to be able to remotely monitor the status of our technology, for troubleshooting and analytics purposes.
 
